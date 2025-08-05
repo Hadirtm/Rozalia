@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>رزالیا | بدلیجات لوکس</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700&display=swap');
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Vazirmatn', sans-serif;
+      background-color: #121212;
+      color: #fff;
+    }
+
+    header {
+      background-color: #1e1e1e;
+      padding: 20px 0;
+      text-align: center;
+      border-bottom: 1px solid #333;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 32px;
+      color: #d4af37;
+      letter-spacing: 2px;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #ccc;
+      margin: 0 12px;
+      font-size: 16px;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #d4af37;
+    }
+
+    .hero {
+      background-image: url('https://images.unsplash.com/photo-1603201667141-88de7eaa6b8a');
+      background-size: cover;
+      background-position: center;
+      height: 400px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+      position: relative;
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.5);
+    }
+
+    .hero h2 {
+      font-size: 40px;
+      z-index: 2;
+      position: relative;
+      color: #fff;
+    }
+
+    .section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .section h2 {
+      color: #d4af37;
+      margin-bottom: 40px;
+      font-size: 28px;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 30px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .product {
+      background-color: #1c1c1c;
+      border: 1px solid #333;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      transition: transform 0.3s;
+    }
+
+    .product:hover {
+      transform: scale(1.03);
+    }
+
+    .product img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .product h3 {
+      margin: 10px 0 5px;
+      color: #fff;
+    }
+
+    .product p {
+      font-size: 14px;
+      color: #bbb;
+      padding-bottom: 10px;
+    }
+
+    .about {
+      max-width: 700px;
+      margin: auto;
+      line-height: 1.8;
+      color: #ddd;
+    }
+
+    footer {
+      background-color: #1e1e1e;
+      padding: 20px;
+      text-align: center;
+      font-size: 14px;
+      color: #999;
+      border-top: 1px solid #333;
+    }
+
+    @media (max-width: 600px) {
+      .hero h2 {
+        font-size: 28px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>رزالیا</h1>
+    <nav>
+      <a href="#">خانه</a>
+      <a href="#">محصولات</a>
+      <a href="#">درباره ما</a>
+      <a href="#">تماس</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>درخشش خاص برای بانوی خاص</h2>
+  </section>
+
+  <section class="section">
+    <h2>جدیدترین محصولات</h2>
+    <div class="products">
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1600718371248-ecd7d3b5c29d" alt="گردنبند">
+        <h3>گردنبند سلطنتی</h3>
+        <p>آبکاری طلای 18 عیار</p>
+      </div>
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1618354690665-f1046b8f579d" alt="دستبند">
+        <h3>دستبند اسپرت</h3>
+        <p>استیل ضد زنگ با طراحی خاص</p>
+      </div>
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1589038904430-ec7b9cb7b9af" alt="انگشتر">
+        <h3>انگشتر نگینی</h3>
+        <p>الهام از طراحی‌های ایتالیایی</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>درباره رزالیا</h2>
+    <div class="about">
+      <p>
+        "رزالیا" برند بدلیجاتی‌ست با الهام از زیبایی زنانه، هنر کلاسیک و ذوق مدرن. ما با استفاده از بهترین متریال و طراحی‌های خاص، سعی داریم به بانوان ایرانی کمک کنیم تا با اعتماد به نفس، بدرخشند.
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    © تمامی حقوق برای رزالیا محفوظ است | تماس: 0912-0000000
+  </footer>
+
+</body>
+</html>
